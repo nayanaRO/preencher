@@ -1,0 +1,6 @@
+# Configuração para o Firebase App Hosting
+# Para detalhes das opções de configuração, acesse:
+# https://firebase.google.com/docs/app-hosting/configure
+
+runConfig:
+  minInstances: 0
